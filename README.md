@@ -5,7 +5,7 @@
 **Building useful software with clean architecture and thoughtful engineering.**
 
 <p>
-    <a href="https://www.linkedin.com/alfonsodiazc09/">
+    <a href="https://www.linkedin.com/in/alfonsodiazc09/">
         <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:alfonsodiazc.09@gmail.com?subject=I%20saw%20your%20GitHub%20profile">
