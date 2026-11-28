@@ -5,10 +5,10 @@
 **Building useful software with clean architecture and thoughtful engineering.**
 
 <p>
-    <a href="https://www.linkedin.com/in/alfonsodiazc09/">
+    <a href="https://www.linkedin.com/in/alfonsodiazc09/" target="_blank">
         <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="mailto:alfonsodiazc.09@gmail.com?subject=I%20saw%20your%20GitHub%20profile">
+    <a href="mailto:alfonsodiazc.09@gmail.com?subject=I%20saw%20your%20GitHub%20profile" target="_blank">
         <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
     <img src="https://img.shields.io/badge/Mexico-1E5BFF?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Mexico" />
@@ -117,10 +117,10 @@ I'm a software engineer based in **Mexico**. I build **mobile apps** and the **b
 ### 🤝 Have an interesting project or want to talk about software engineering?
 
 <p>
-    <a href="https://www.linkedin.com/in/alfonsodiazc09/">
+    <a href="https://www.linkedin.com/in/alfonsodiazc09/" target="_blank">
         <img src="https://img.shields.io/badge/Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Let's connect on LinkedIn" />
     </a>
-    <a href="mailto:alfonsodiazc.09@gmail.com?subject=Let's%20talk">
+    <a href="mailto:alfonsodiazc.09@gmail.com?subject=Let's%20talk" target="_blank">
         <img src="https://img.shields.io/badge/Send_an_email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" />
     </a>
 </p>
